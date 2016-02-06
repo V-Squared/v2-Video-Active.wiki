@@ -1,4 +1,5 @@
 # Table of Contents
+- [What Next Frame does](#what-next-frame-does)
 - [The Problems](#the-problems)
 - [Understanding how currentTime works](#understanding-how-currenttime-works)
 - [Behavior of HTML5 Video Player](#behavior-of-html5-video-player)
@@ -11,8 +12,8 @@
 
 
 
-
-
+# What Next Frame does
+Imagine you have a Video Player that has two additional buttons: 1) Go to next Frame 2) go to previous Frame. This is desirable if you want to use the Video Player to play a Video that is a 360 spin, or if you want to give the user more control to go to specific frames. 
 
 # The Problems
 ## Our first Implementation
