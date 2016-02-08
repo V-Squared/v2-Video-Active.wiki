@@ -68,7 +68,7 @@ After some more digging and more try and error we understood that video.currentT
 ## Definition at w3schols
 - [w3schools►currentTime](http://www.w3schools.com/tags/av_prop_currenttime.asp
 
-## What current.Time does
+## What currentTime does
 Video comes with a time code. Time code is very simple. It tells you where you are in the video. It works like you start a stop watch when you start the video and you stop the watch when you stop the video. The time you see on the stop watch is the current time where the video is at this point. In programming of the HTML5 Video Player this time is called video.currentTime.
 
 
