@@ -97,11 +97,11 @@ We found by experimentation that the HTML5 Video Player is not repeatable in dis
 ### When to use currentTimeClean
 1. **After Pause:** 
    1. User pauses Video
-   2. We reade video.current.Time
+   2. We read video.current.Time
    3. we clean up the read time
    4. we write back the cleaned up time to the Video Player
 2. **Computing next / previous frame
-   1. We computer time of next / previous frame
+   1. We compute time of next / previous frame
    2. we clean up the computed time 
    3. we write back the cleaned up time to the Video Player
 
@@ -123,6 +123,8 @@ Note: frameNumber is an Integer, as in ( 1, 2, 3, 4, ...)
 2. ```currentTimeClean = round((frameNumber * frameDuration)) + 0.01;```
 
 Note: Rounding is to precision of 6 digits behind comma
+
+
 
 ### Example 20 fps
 - Say we read the currentTime = 0.172452
@@ -225,3 +227,4 @@ Drawing the Call Sequence Diagram will help you:
 
 1. Clear you mind. It is likely that during drawing you will find any logic problems
 2. Once you have the diagram you will be able to explain what you are doing to others. This will put you in a good position to get help.
+
